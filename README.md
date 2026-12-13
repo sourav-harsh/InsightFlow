@@ -16,6 +16,8 @@ The architecture emphasizes reliability and scalability through:
 - PostgreSQL-backed metadata and analytics results
 - Docker-based deployment
 
+[Demo Video](https://www.loom.com/share/d5bf505a799043ad93808590455b7415)
+
 ---
 
 ## Table of Contents
