@@ -18,6 +18,12 @@ The architecture emphasizes reliability and scalability through:
 
 [Demo Video](https://www.loom.com/share/d5bf505a799043ad93808590455b7415)
 
+## Quick Look
+![Dashboard](./assets/images/Dashboard.jpeg)
+![PieChart](./assets/images/PieChart.jpeg)
+![RowAnalytics](./assets/images/RowAnalytics.jpeg)
+![UploadSection](./assets/images/UploadSection.jpeg)
+
 ---
 
 ## Table of Contents
